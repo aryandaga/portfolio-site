@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "version": 1,
+    "lastUpdated": "2026-06-30",
+    "source": "Resume_Deloitte.pdf",
+    "note": "All content extracted verbatim from the resume. Nothing fabricated. Fields marked TBD must be supplied by the owner before launch."
+  },
+  "identity": {
+    "name": "Aryan Daga",
+    "title": "AI Engineer",
+    "headline": "Building production AI systems — LLMs, RAG, Computer Vision, and Cloud Data Platforms.",
+    "tagline": "4th-Year CS & AI undergraduate",
+    "summary": "Computer Science & AI undergraduate with experience in AI/ML, Data Engineering, Full-Stack Development, and Automation. Skilled in building intelligent systems using Large Language Models, Computer Vision, NLP, and Cloud Data Platforms. Experienced in developing end-to-end software solutions, conducting machine learning research, and leading cross-functional teams in hackathons, internships, and university projects.",
+    "location": "India",
+    "availability": "Open to AI/ML Engineering roles & internships"
+  },
+  "contact": {
+    "linkedin": "https://www.linkedin.com/in/dagaryan",
+    "github": "https://github.com/aryandaga",
+    "email": "thearyandaga@gmail.com",
+    "resume": "/Resume_Aryan_Daga.pdf"
+  },
+  "stats": [
+    { "label": "F1 lift (cross-domain fake news)", "value": 19, "suffix": "pts", "detail": "43% → 62% on unseen domains" },
+    { "label": "Languages supported (KrishiHal)", "value": 7, "suffix": "", "detail": "Multilingual voice AI assistant" },
+    { "label": "Client websites shipped", "value": 8, "suffix": "+", "detail": "Next.js & Angular at Vizgo" },
+    { "label": "AI/ML projects built", "value": 4, "suffix": "", "detail": "LLM, RAG, RL & agentic systems" }
+  ],
+  "experience": [
+    {
+      "id": "bluepi",
+      "company": "BluePi Consulting",
+      "role": "Snowflake Intern",
+      "type": "Internship",
+      "location": "India",
+      "start": "TBD",
+      "end": "TBD",
+      "highlights": [
+        "Migrated SQL workloads to Snowflake and optimized ETL pipelines.",
+        "Built Tableau / Power BI dashboards for business and pipeline monitoring.",
+        "Automated real-time data ingestion using Snowpipe."
+      ],
+      "stack": ["Snowflake", "SQL", "ETL", "Snowpipe", "Tableau", "Power BI"]
+    },
+    {
+      "id": "vizgo",
+      "company": "Vizgo Supply Chain Management",
+      "role": "Full Stack Developer",
+      "type": "Full-time / Contract",
+      "location": "India",
+      "start": "TBD",
+      "end": "TBD",
+      "highlights": [
+        "Developed 8+ client websites using Next.js and Angular.",
+        "Built backend APIs using Flask and Express.js.",
+        "Implemented authentication and cloud storage using Firebase."
+      ],
+      "stack": ["Next.js", "Angular", "Flask", "Express.js", "Firebase"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "grantpilot",
+      "name": "GrantPilot",
+      "subtitle": "AI-native CRM for Investor Procurement",
+      "category": "LLM / Full-Stack",
+      "featured": true,
+      "description": "Platform for investor discovery, proposal generation, and document intelligence.",
+      "highlights": [
+        "Built platform for investor discovery, proposal generation, and document intelligence.",
+        "Developed AI-assisted research and secure document retrieval with RBAC.",
+        "Designed workflow management for lead tracking and team collaboration."
+      ],
+      "stack": ["LLMs", "Document Intelligence", "RBAC", "Full-Stack"],
+      "links": { "github": "https://github.com/aryandaga/grant-pilot", "demo": "TBD" }
+    },
+    {
+      "id": "zero-shot-fake-news",
+      "name": "Zero-Shot Fake News Detection",
+      "subtitle": "RoBERTa + PPO for cross-domain detection",
+      "category": "Research / Reinforcement Learning",
+      "featured": true,
+      "isResearch": true,
+      "description": "A RoBERTa + PPO framework for cross-domain fake news detection using domain-invariant representations.",
+      "highlights": [
+        "Developed a RoBERTa + PPO framework for cross-domain fake news detection.",
+        "Designed a reinforcement learning pipeline for domain-invariant text representations.",
+        "Improved unseen-domain F1 score from 43% to 62%."
+      ],
+      "metric": { "label": "Unseen-domain F1", "from": "43%", "to": "62%" },
+      "stack": ["RoBERTa", "PPO", "Reinforcement Learning", "NLP", "PyTorch"],
+      "links": { "github": "https://github.com/aryandaga/FakeNewsDetection", "paper": "TBD" }
+    },
+    {
+      "id": "krishihal",
+      "name": "KrishiHal",
+      "subtitle": "Multilingual AI Assistant for Farmers",
+      "category": "LLM / Voice / Multilingual",
+      "featured": true,
+      "description": "A multilingual voice AI assistant for farmers supporting 7 Indian languages.",
+      "highlights": [
+        "Built a multilingual AI assistant supporting 7 Indian languages.",
+        "Integrated LLMs, speech-to-text, and text-to-speech for voice-based interaction.",
+        "Winner of Hack Aeternum 2025 (Agri-Tech)."
+      ],
+      "badges": ["Winner — Hack Aeternum 2025", "Incubated at IIT Roorkee"],
+      "stack": ["LLMs", "Speech-to-Text", "Text-to-Speech", "Multilingual NLP"],
+      "links": { "github": "https://github.com/akashhguptaa/krishi-hal", "demo": "TBD" }
+    },
+    {
+      "id": "kathaai",
+      "name": "KathaAI",
+      "subtitle": "Citation-Based Historical RAG System",
+      "category": "RAG / LLM",
+      "featured": true,
+      "description": "A RAG pipeline over curated Indian history and cultural datasets producing citation-backed, multi-perspective responses.",
+      "highlights": [
+        "Developed a RAG pipeline over curated Indian history and cultural datasets.",
+        "Enabled citation-backed, multi-perspective AI-generated responses.",
+        "Optimized retrieval and long-context reasoning for factual accuracy."
+      ],
+      "stack": ["RAG", "LLMs", "Retrieval", "Long-Context Reasoning"],
+      "links": { "github": "https://github.com/aryandaga/advNLP", "demo": "TBD" }
+    }
+  ],
+  "skills": [
+    {
+      "group": "Programming",
+      "items": ["Python", "C++", "Java", "JavaScript/TypeScript", "SQL"]
+    },
+    {
+      "group": "AI / ML",
+      "items": ["Machine Learning", "NLP", "LLMs", "Reinforcement Learning", "Computer Vision"]
+    },
+    {
+      "group": "Frameworks",
+      "items": ["PyTorch", "TensorFlow", "OpenCV", "Next.js", "Angular", "Flask", "Express.js"]
+    },
+    {
+      "group": "Cloud & Data",
+      "items": ["Snowflake", "BigQuery", "ETL", "Firebase", "Tableau", "Power BI"]
+    },
+    {
+      "group": "Tools",
+      "items": ["Git", "Docker", "Linux"]
+    }
+  ],
+  "achievements": [
+    { "title": "Winner, Hack Aeternum 2025 (Agri-Tech)", "type": "award" },
+    { "title": "Incubated at IIT Roorkee for KrishiHal", "type": "recognition" },
+    { "title": "Semi-Finalist, BCG Bruce Henderson Ideathon", "type": "award" },
+    { "title": "Core Member, LEAP AI Club", "type": "leadership" }
+  ],
+  "leadership": [
+    {
+      "title": "Core Member, LEAP AI Club",
+      "detail": "Active core member of the university AI club."
+    },
+    {
+      "title": "Cross-functional team leadership",
+      "detail": "Led cross-functional teams across hackathons, internships, and university projects."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Plaksha University",
+      "degree": "B.Tech, Computer Science & AI",
+      "status": "Final year",
+      "start": "2023",
+      "end": "2027"
+    },
+    {
+      "institution": "DPS RK Puram",
+      "degree": "CBSE",
+      "status": "Graduated",
+      "end": "2022"
+    }
+  ]
+}
