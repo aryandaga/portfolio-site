@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 import { Counter } from "@/components/motion/counter";
 import { Terminal, type TerminalLine } from "@/components/hero/terminal";
 import { content } from "@/lib/content";
+import { EASE_OUT } from "@/lib/motion";
 
 const { identity, contact, stats } = content;
 
@@ -43,7 +44,7 @@ export function Hero() {
     show: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.55, ease: [0.21, 0.47, 0.32, 0.98] },
+      transition: { duration: 0.55, ease: EASE_OUT },
     },
   };
 
@@ -154,7 +155,7 @@ export function Hero() {
         <motion.div
           initial={reduce ? false : { opacity: 0, y: 24, scale: 0.98 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
-          transition={{ duration: 0.7, delay: 0.25, ease: [0.21, 0.47, 0.32, 0.98] }}
+          transition={{ duration: 0.7, delay: 0.25, ease: EASE_OUT }}
           className="w-full"
         >
           <Terminal lines={TERMINAL_LINES} />

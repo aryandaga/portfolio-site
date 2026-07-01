@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion, type HTMLMotionProps } from "framer-motion";
+import { EASE_OUT } from "@/lib/motion";
 
 type ScrollRevealProps = HTMLMotionProps<"div"> & {
   /** Stagger delay in seconds. */
@@ -27,7 +28,7 @@ export function ScrollReveal({
       initial={reduce ? false : { opacity: 0, y }}
       whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.5, delay, ease: [0.21, 0.47, 0.32, 0.98] }}
+      transition={{ duration: 0.5, delay, ease: EASE_OUT }}
       {...props}
     >
       {children}
